@@ -3623,6 +3623,72 @@
       },
       "scheme": "file",
       "title": "Violência contra Mulheres SES 2026"
+    },
+    {
+      "path": "data/dados_cronicas_SES_2024.csv",
+      "name": "dados_cronicas_ses_2024",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8-sig",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "dt_obito",
+            "type": "date"
+          },
+          {
+            "name": "dt_nascimento",
+            "type": "date"
+          },
+          {
+            "name": "nu_idade",
+            "type": "geopoint"
+          },
+          {
+            "name": "sg_sexo",
+            "type": "string"
+          },
+          {
+            "name": "tp_raca_cor",
+            "type": "string"
+          },
+          {
+            "name": "tp_escolaridade",
+            "type": "string"
+          },
+          {
+            "name": "co_municipio_ibge_residencia",
+            "type": "string"
+          },
+          {
+            "name": "co_municipio_ibge_ocorrencia",
+            "type": "string"
+          },
+          {
+            "name": "co_cid_causa_basica",
+            "type": "string"
+          },
+          {
+            "name": "desc_cid_causa_basica",
+            "type": "string"
+          },
+          {
+            "name": "capitulo_cid_causa_basica",
+            "type": "string"
+          },
+          {
+            "name": "categoria_cid_causa_basica",
+            "type": "string"
+          }
+        ]
+      },
+      "title": "Insira um título humanamente legível para este recurso.",
+      "description": "Insira a descrição/explicação detalhada deste recurso."
     }
   ],
   "title": "Violência contra Mulheres - SES"
