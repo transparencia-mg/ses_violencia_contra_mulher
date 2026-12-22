@@ -29,22 +29,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -53,105 +53,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2010
   - dialect:
@@ -181,22 +181,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -205,105 +205,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2011
   - dialect:
@@ -333,22 +333,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -357,105 +357,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2012
   - dialect:
@@ -485,22 +485,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -509,105 +509,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2013
   - dialect:
@@ -637,22 +637,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -661,105 +661,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2014
   - dialect:
@@ -789,22 +789,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -813,105 +813,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2015
   - dialect:
@@ -941,22 +941,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -965,105 +965,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2016
   - dialect:
@@ -1093,22 +1093,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -1117,105 +1117,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2017
   - dialect:
@@ -1245,22 +1245,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -1269,105 +1269,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2018
   - dialect:
@@ -1397,22 +1397,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -1421,105 +1421,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2019
   - dialect:
@@ -1549,22 +1549,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -1573,105 +1573,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2020
   - dialect:
@@ -1701,22 +1701,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -1725,105 +1725,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2021
   - dialect:
@@ -1853,22 +1853,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -1877,105 +1877,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2022
   - dialect:
@@ -2005,22 +2005,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -2029,105 +2029,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-             - 'Heterossexual'
-             - 'Homossexual'
-             - 'Bissexual'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2023
   - dialect:
@@ -2157,22 +2157,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -2181,105 +2181,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-              - 'Sim'
-              - 'Não'
-              - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-              - 'Heterossexual'
-              - 'Homossexual'
-              - 'Bissexual'
-              - 'Não se Aplica'
-              - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2024
   - dialect:
@@ -2309,22 +2309,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -2333,105 +2333,105 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-              - 'Sim'
-              - 'Não'
-              - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-              - 'Heterossexual'
-              - 'Homossexual'
-              - 'Bissexual'
-              - 'Não se Aplica'
-              - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2025
   - dialect:
@@ -2461,22 +2461,22 @@ resources:
           title: Sexo
           description: Sexo
           constraints:
-             enum:
-               - 'Feminino'
-               - 'Masculino'
-               - 'Ignorado'
+            enum:
+              - Feminino
+              - Masculino
+              - Ignorado
         - name: cs_raca
           type: string
           title: Raça/Cor
           description: Raça/Cor
-          constraints: 
-             enum:
-               - 'Branca'
-               - 'Preta'
-               - 'Amarela'
-               - 'Parda'
-               - 'Indígena'
-               - 'Ignorado'
+          constraints:
+            enum:
+              - Branca
+              - Preta
+              - Amarela
+              - Parda
+              - Indígena
+              - Ignorado
         - name: id_mn_resi
           type: string
           title: Cidade de residência
@@ -2485,105 +2485,142 @@ resources:
           type: string
           title: Local de ocorrência
           description: Local de ocorrência do evento notificado
-          constraints: 
-             enum:
-             - 'Residencia'
-             - 'Habitação coletiva'
-             - 'Escola'
-             - 'Local de pratica esportiva'
-             - 'Bar ou similar'
-             - 'Via pública'
-             - 'Comercio/Serviços'
-             - 'Industria/Construção'
-             - 'Outro'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Residencia
+              - Habitação coletiva
+              - Escola
+              - Local de pratica esportiva
+              - Bar ou similar
+              - Via pública
+              - Comercio/Serviços
+              - Industria/Construção
+              - Outro
+              - Ignorado
         - name: out_vezes
           type: string
           title: Aconteceu outras vezes?
           description: Violência é de repetição
-          constraints: 
-             enum:
-              - 'Sim'
-              - 'Não'
-              - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: les_autop
           type: string
           title: Lesão autoprovocada
           description: Tipo de violência- lesão autoprovocada
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
-             - 'Não se aplica'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
+              - Não se aplica
         - name: viol_fisic
           type: string
           title: Violência Física
           description: Tipo de violência- física
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_psico
           type: string
           title: Violencia Psicológica
           description: Tipo de violência- psicológica/moral
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: viol_sexu
           type: string
           title: Violencia Sexual
           description: Tipo de violência - sexual
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: num_envolv
           type: string
           title: Número de envolvidos
           description: Número de envolvidos na situação de violência
-          constraints: 
-             enum:
-             - 'Sim'
-             - 'Não'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Sim
+              - Não
+              - Ignorado
         - name: autor_sexo
           type: string
           title: Sexo do autor
           description: Sexo do provável autor da agressão
-          constraints: 
-             enum:
-             - 'Masculino'
-             - 'Feminino'
-             - 'Ambos os sexos'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Masculino
+              - Feminino
+              - Ambos os sexos
+              - Ignorado
         - name: orient_sex
           type: any
           title: Orientação sexual
           description: Orientação sexual da vítima de violência
-          constraints: 
-             enum:
-              - 'Heterossexual'
-              - 'Homossexual'
-              - 'Bissexual'
-              - 'Não se Aplica'
-              - 'Ignorado'
+          constraints:
+            enum:
+              - Heterossexual
+              - Homossexual
+              - Bissexual
+              - Não se Aplica
+              - Ignorado
         - name: ident_gen
           type: any
           title: Identidade de gênero
           description: Identidade de gênero da vítima de violência
-          constraints: 
-             enum:
-             - 'Travesti'
-             - 'Transsexual Mulher'
-             - 'Transsexual Homem'
-             - 'Não se Aplica'
-             - 'Ignorado'
+          constraints:
+            enum:
+              - Travesti
+              - Transsexual Mulher
+              - Transsexual Homem
+              - Não se Aplica
+              - Ignorado
     scheme: file
     title: Violência contra Mulheres SES 2026
+  - path: data/dados_cronicas_SES_2024.csv
+    name: dados_cronicas_ses_2024
+    profile: tabular-data-resource
+    scheme: file
+    format: csv
+    hashing: md5
+    encoding: utf-8-sig
+    dialect:
+      delimiter: ;
+    schema:
+      fields:
+        - name: dt_obito
+          type: date
+        - name: dt_nascimento
+          type: date
+        - name: nu_idade
+          type: geopoint
+        - name: sg_sexo
+          type: string
+        - name: tp_raca_cor
+          type: string
+        - name: tp_escolaridade
+          type: string
+        - name: co_municipio_ibge_residencia
+          type: string
+        - name: co_municipio_ibge_ocorrencia
+          type: string
+        - name: co_cid_causa_basica
+          type: string
+        - name: desc_cid_causa_basica
+          type: string
+        - name: capitulo_cid_causa_basica
+          type: string
+        - name: categoria_cid_causa_basica
+          type: string
+    title: Insira um título humanamente legível para este recurso.
+    description: Insira a descrição/explicação detalhada deste recurso.
 title: Violência contra Mulheres - SES
