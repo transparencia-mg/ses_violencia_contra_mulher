@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.956,
+  "time": 3.706,
   "errors": [],
   "tasks": [
     {
@@ -223,7 +223,7 @@
           "rows": 0
         }
       },
-      "time": 0.065,
+      "time": 0.083,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -36472,7 +36472,7 @@
           "rows": 0
         }
       },
-      "time": 0.063,
+      "time": 0.081,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -72721,7 +72721,7 @@
           "rows": 0
         }
       },
-      "time": 0.046,
+      "time": 0.06,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -108970,7 +108970,7 @@
           "rows": 0
         }
       },
-      "time": 0.045,
+      "time": 0.059,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -145219,7 +145219,7 @@
           "rows": 0
         }
       },
-      "time": 0.045,
+      "time": 0.059,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -181468,7 +181468,7 @@
           "rows": 0
         }
       },
-      "time": 0.04,
+      "time": 0.053,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -217717,7 +217717,7 @@
           "rows": 0
         }
       },
-      "time": 0.041,
+      "time": 0.055,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -253966,7 +253966,7 @@
           "rows": 0
         }
       },
-      "time": 0.041,
+      "time": 0.053,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -290215,7 +290215,7 @@
           "rows": 0
         }
       },
-      "time": 0.042,
+      "time": 0.054,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -326464,7 +326464,7 @@
           "rows": 0
         }
       },
-      "time": 0.04,
+      "time": 0.053,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -362713,7 +362713,7 @@
           "rows": 0
         }
       },
-      "time": 0.048,
+      "time": 0.063,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -398962,7 +398962,7 @@
           "rows": 0
         }
       },
-      "time": 0.041,
+      "time": 0.053,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -435211,7 +435211,7 @@
           "rows": 0
         }
       },
-      "time": 0.047,
+      "time": 0.065,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -471460,7 +471460,7 @@
           "rows": 0
         }
       },
-      "time": 0.041,
+      "time": 0.053,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -507709,7 +507709,7 @@
           "rows": 0
         }
       },
-      "time": 0.041,
+      "time": 0.055,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -543958,7 +543958,7 @@
           "rows": 0
         }
       },
-      "time": 0.041,
+      "time": 0.054,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -580207,7 +580207,7 @@
           "rows": 0
         }
       },
-      "time": 0.04,
+      "time": 0.053,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -616235,11 +616235,112 @@
         "errors": 1000
       },
       "valid": false
+    },
+    {
+      "resource": {
+        "path": "data/dados_cronicas_SES_2024.csv",
+        "name": "dados_cronicas_ses_2024",
+        "profile": "tabular-data-resource",
+        "scheme": "file",
+        "format": "csv",
+        "hashing": "md5",
+        "encoding": "utf-8-sig",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "schema": {
+          "fields": [
+            {
+              "name": "dt_obito",
+              "type": "date"
+            },
+            {
+              "name": "dt_nascimento",
+              "type": "date"
+            },
+            {
+              "name": "nu_idade",
+              "type": "geopoint"
+            },
+            {
+              "name": "sg_sexo",
+              "type": "string"
+            },
+            {
+              "name": "tp_raca_cor",
+              "type": "string"
+            },
+            {
+              "name": "tp_escolaridade",
+              "type": "string"
+            },
+            {
+              "name": "co_municipio_ibge_residencia",
+              "type": "string"
+            },
+            {
+              "name": "co_municipio_ibge_ocorrencia",
+              "type": "string"
+            },
+            {
+              "name": "co_cid_causa_basica",
+              "type": "string"
+            },
+            {
+              "name": "desc_cid_causa_basica",
+              "type": "string"
+            },
+            {
+              "name": "capitulo_cid_causa_basica",
+              "type": "string"
+            },
+            {
+              "name": "categoria_cid_causa_basica",
+              "type": "string"
+            }
+          ]
+        },
+        "title": "Insira um título humanamente legível para este recurso.",
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
+        "stats": {
+          "hash": "225b94b7aa2b9edd3cbf0453ddaca15b",
+          "bytes": 14565526,
+          "fields": 12,
+          "rows": 82731
+        }
+      },
+      "time": 2.44,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
     }
   ],
   "stats": {
     "errors": 17000,
-    "tasks": 17
+    "tasks": 18
   },
   "valid": false
 }
